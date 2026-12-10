@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101416">
+  <meta name="description" content="Utopia Matrix is an independent developer and publisher of games, mobile apps, and software.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Utopia Matrix">
+  <meta property="og:title" content="Utopia Matrix — Independent Developer & Publisher">
+  <meta property="og:description" content="Utopia Matrix is an independent developer and publisher of games, mobile apps, and software.">
+  <meta property="og:url" content="https://utopiamatrix.github.io/">
+  <link rel="canonical" href="https://utopiamatrix.github.io/">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="site.js"></script>
+  <title>Utopia Matrix — Independent Developer &amp; Publisher</title>
+</head>
+<body>
+  <a class="skip" href="#main" data-text="skip">Skip to content</a>
+  <header class="header">
+    <div class="shell header-layout">
+      <a class="brand" href="#home">Utopia <span>Matrix</span></a>
+      <nav class="navigation" aria-label="Main navigation" data-label="navigation">
+        <a href="#home" data-text="home">Home</a>
+        <a href="#games" data-text="games">Games</a>
+        <a href="#apps" data-text="apps">Apps</a>
+        <a href="#about" data-text="about">About</a>
+        <a href="#support" data-text="support">Support</a>
+        <a href="#privacy" data-text="privacy">Privacy</a>
+        <a href="#contacts" data-text="contacts">Contacts</a>
+      </nav>
+      <div class="languages" role="group" aria-label="Language" data-label="language">
+        <button type="button" lang="en" aria-label="English" aria-pressed="true" data-lang="en">EN</button>
+        <button type="button" lang="ru" aria-label="Русский" aria-pressed="false" data-lang="ru">RU</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="home" aria-labelledby="home-title" tabindex="-1">
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <h1 id="home-title">
+            <img class="hero-logo" src="utopia-matrix-logo-v0.1.png" width="419" height="272" alt="Utopia Matrix">
+          </h1>
+          <p class="slogan" data-text="slogan">Create without limits</p>
+          <p class="hero-description" data-text="description">An independent developer and publisher of games, mobile apps, and software.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#games"><span data-text="exploreGames">Explore games</span><span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#apps"><span data-text="viewApps">View apps</span><span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-grid"></div>
+          <div class="art-orbit orbit-outer"></div>
+          <div class="art-orbit orbit-inner"></div>
+          <div class="art-core"></div>
+          <i class="art-point point-top"></i>
+          <i class="art-point point-bottom"></i>
+          <i class="art-point point-middle"></i>
+        </div>
+      </div>
+    </section>
+
+    <div class="shell section-grid">
+      <section class="panel catalog-panel" id="games" aria-labelledby="games-title" tabindex="-1">
+        <span class="section-icon icon-games" aria-hidden="true">✦</span>
+        <h2 id="games-title" data-text="games">Games</h2>
+        <p id="games-empty" class="catalog-empty" data-text="gamesEmpty">No games are listed yet.</p>
+        <ul class="entries" id="games-list" hidden></ul>
+      </section>
+
+      <section class="panel catalog-panel" id="apps" aria-labelledby="apps-title" tabindex="-1">
+        <span class="section-icon icon-apps" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <h2 id="apps-title" data-text="apps">Apps</h2>
+        <p id="apps-empty" class="catalog-empty" data-text="appsEmpty">No apps are listed yet.</p>
+        <ul class="entries" id="apps-list" hidden></ul>
+      </section>
+
+      <section class="panel" id="about" aria-labelledby="about-title" tabindex="-1">
+        <h2 id="about-title" data-text="about">About</h2>
+        <p data-text="aboutText">Utopia Matrix is an independent brand that develops and publishes digital products, including games, mobile apps, and software.</p>
+      </section>
+
+      <section class="panel" id="support" aria-labelledby="support-title" tabindex="-1">
+        <h2 id="support-title" data-text="support">Support</h2>
+        <p data-text="supportText">For help with a product, email us with the product name and a description of the issue.</p>
+        <a class="text-link" href="mailto:utopiamatrix.dev@gmail.com">utopiamatrix.dev@gmail.com</a>
+      </section>
+
+      <section class="panel" id="privacy" aria-labelledby="privacy-title" tabindex="-1">
+        <h2 id="privacy-title" data-text="privacy">Privacy</h2>
+        <p data-text="privacyText">App-specific privacy policies will be published here after each app’s functionality has been audited.</p>
+        <ul class="entries" id="privacy-list" hidden></ul>
+      </section>
+
+      <section class="panel" id="contacts" aria-labelledby="contacts-title" tabindex="-1">
+        <h2 id="contacts-title" data-text="contacts">Contacts</h2>
+        <a class="text-link" href="mailto:utopiamatrix.dev@gmail.com">utopiamatrix.dev@gmail.com</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-layout">
+      <span class="brand">Utopia <span>Matrix</span></span>
+      <a class="back-top" href="#home"><span data-text="backTop">Back to top</span> <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
